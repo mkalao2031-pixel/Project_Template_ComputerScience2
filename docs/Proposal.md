@@ -63,4 +63,6 @@ Flowchart
 Attach or draw a flowchart showing how the program will work.
 Our flowchart is a separate file
 
+Repository link: https://github.com/mkalao2031-pixel/Project_Template_ComputerScience2.git
+
 
