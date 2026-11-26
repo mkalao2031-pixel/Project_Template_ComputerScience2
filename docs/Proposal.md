@@ -1,5 +1,5 @@
 📌 Project Proposal (Draft)
-📝 Project Title
+📝 Project Title:
 Honest Attendance Tracker (HAT)
 
 🔍 Problem Statement
@@ -61,5 +61,6 @@ Invalid student ID
 
 Flowchart
 Attach or draw a flowchart showing how the program will work.
+Our flowchart is a separate file
 
 
