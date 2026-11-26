@@ -45,7 +45,7 @@ What kind of results will your program display?
 Describe your program’s logic:
 
 Pseudocode
-Write your steps in plain English.
+Write your steps in plain English:
 Begin 
 Time in
 Select student profile
